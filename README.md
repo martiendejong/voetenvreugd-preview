@@ -1,4 +1,4 @@
-# Voetenvreugd preview (concept, niet gepubliceerd)
+# Voetenvreugd preview (concept)
 
 Open: `F:\projects\voetenvreugd-preview\index.html` (statisch, geen build). Niet gepusht, niet gedeployed.
 
@@ -20,3 +20,11 @@ Originelen staan buiten de repo (F:\temp\claude\vv_raw); img/ bevat geoptimalise
 5. Huisstijl: kleuren/logo zijn afgeleid (CSS-woordmerk + teentjes); het oorspronkelijke logo staat in img/prod-logo.webp. Naam brancheverband ontbreekt. Productfoto's ontbreken voor 9 van 12 webshopproducten (placeholder).
 6. Webshop is demo (geen backend); "Bestellen via WhatsApp" opent alleen een vooringevuld bericht bij klik.
 7. Geen geo-coordinaten/openingstijden in JSON-LD (niet bekend).
+
+
+## Update 2026-12-03: groen/goud/crème naar mockup
+- Palet: bosgroen, warm goud (CTA, vervangt koraal), crème; Fraunces + Figtree. Kleurcorrectie van foto's via CSS-variabelen `--g-hero`, `--g-photo`, `--g-macro`, `--g-stock`, `--tone-hero` bovenin css/style.css.
+- Beelden, AI-gegenereerd (illustratief sfeerbeeld, gelabeld "Sfeerbeeld" op de kaarten): beh-medisch, beh-likdoorn, beh-ingegroeid, beh-orthese, beh-preventie (gpt-image-2 via de OpenAI API, lokaal script), hoek-planten (bladeren op zwart, `mix-blend-mode:screen`). Originelen in F:	emp\claudev_raw2.
+- Echte praktijkfoto's: hero-praktijk, praktijk-werk, behandeltafel, close-handschoen, orthese-*, diploma-duo, producten.
+- Placeholders uit de mockup vervangen: "Gecertificeerd & ervaren" en "Meestal binnen 1 week" zijn weggelaten (trust: Master Orthesiologie volgens huidige site; kaartregel: "Praktijkdagen en tijden nog te bevestigen"); eyebrow "Medisch pedicure" werd "Pedicurepraktijk"; mockup-quote vervangen door de bestaande geparafraseerde review, gemarkeerd "echte review volgt".
+- Nieuw: sectie "Over mij" (tekst alleen uit bestaande sitegegevens), dropdown Behandelingen.

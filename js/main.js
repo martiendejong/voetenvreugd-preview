@@ -39,7 +39,7 @@ COMPLAINTS.forEach(function(c){
 function pick(k,focus){
   var c=COMPLAINTS.filter(function(x){return x.k===k})[0];if(!c)return;
   $$('.chip',chips).forEach(function(b){b.setAttribute('aria-checked',b.dataset.k===k)});
-  out.innerHTML='<div class="pick-res in"><p class="over" style="margin:0">Aanbevolen bij: '+c.l.toLowerCase()+'</p><h3>'+c.t+'</h3><p class="why">'+c.why+'</p><p class="pp">'+eur(c.p)+(c.u?' <small>'+c.u+'</small>':'')+'</p><div class="acts"><a class="btn btn-coral" href="'+BOOK+'" target="_blank" rel="noopener">Boek '+c.t.toLowerCase()+'</a><a class="t" href="'+c.a+'">Bekijk in de prijslijst</a></div></div>';
+  out.innerHTML='<div class="pick-res in"><p class="over" style="margin:0">Aanbevolen bij: '+c.l.toLowerCase()+'</p><h3>'+c.t+'</h3><p class="why">'+c.why+'</p><p class="pp">'+eur(c.p)+(c.u?' <small>'+c.u+'</small>':'')+'</p><div class="acts"><a class="btn btn-gold" href="'+BOOK+'" target="_blank" rel="noopener">Boek '+c.t.toLowerCase()+'</a><a class="t" href="'+c.a+'">Bekijk in de prijslijst</a></div></div>';
   if(focus)out.focus({preventScroll:true});
 }
 chips.addEventListener('click',function(e){var b=e.target.closest('.chip');if(b)pick(b.dataset.k)});
