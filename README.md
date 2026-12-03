@@ -28,3 +28,9 @@ Originelen staan buiten de repo (F:\temp\claude\vv_raw); img/ bevat geoptimalise
 - Echte praktijkfoto's: hero-praktijk, praktijk-werk, behandeltafel, close-handschoen, orthese-*, diploma-duo, producten.
 - Placeholders uit de mockup vervangen: "Gecertificeerd & ervaren" en "Meestal binnen 1 week" zijn weggelaten (trust: Master Orthesiologie volgens huidige site; kaartregel: "Praktijkdagen en tijden nog te bevestigen"); eyebrow "Medisch pedicure" werd "Pedicurepraktijk"; mockup-quote vervangen door de bestaande geparafraseerde review, gemarkeerd "echte review volgt".
 - Nieuw: sectie "Over mij" (tekst alleen uit bestaande sitegegevens), dropdown Behandelingen.
+
+
+## Update 2026-12-03: eigen logo en beelden in de vertrouwensband
+- Logo: het EIGEN logo van de praktijk (multicolour voet, "VOET & VREUGD", "pedicure praktijk Rolde"), afkomstig van de huidige site (header.png, transparant, bijgesneden). Niet getekend of herkleurd. In header, footer, favicon/touch-icon en JSON-LD (`logo`) in `img/logo.png` / `img/logo-sm.png`; getoond op een crème badge (hangt in de header onder de balk, krimpt bij scrollen). Er is alleen een raster-bron (1799x1201), geen vector: het bestand logo.svg dat bij de download zat was een ander merk (ProVoet) en is NIET gebruikt. Vraag het vectorlogo op bij de praktijk.
+- Vertrouwensband: 4 AI-gegenereerde beelden (gpt-image-2, lokaal script, 1024x1536, bijgesneden naar 4:5) in boogvorm: `trust-orthese`, `trust-aandacht`, `trust-preventie`, `trust-praktijk` (+ @2x). Illustratief, geen echt werk van de praktijk; het praktijkinterieur draagt het label "Sfeerbeeld" tot er een echte foto voor in de plaats komt. Kleurcorrectie via `--g-trust` in css/style.css. Originelen: F:	emp\claudev_raw3.
+- Chatknop gebruikt de bestaande praktijkfoto-avatar (niet het logo).
