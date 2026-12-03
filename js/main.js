@@ -77,7 +77,7 @@ var drawer=$('#drawer'),scrim=$('#scrim');
 function lastFocus(){return lastFocus.el}
 function openCart(){lastFocus.el=document.activeElement;drawer.classList.add('open');drawer.setAttribute('aria-hidden','false');scrim.hidden=false;$('#cartClose').focus()}
 function closeCart(){if(!drawer.classList.contains('open'))return;drawer.classList.remove('open');drawer.setAttribute('aria-hidden','true');scrim.hidden=true;if(lastFocus.el)lastFocus.el.focus()}
-$('#cartOpen').addEventListener('click',openCart);$('#cartClose').addEventListener('click',closeCart);scrim.addEventListener('click',closeCart);
+$('#cartOpen').addEventListener('click',function(){if(!Object.keys(cart).length){var shop=document.getElementById('webshop');if(shop)shop.scrollIntoView({behavior:'smooth'});return}openCart()});$('#cartClose').addEventListener('click',closeCart);scrim.addEventListener('click',closeCart);
 function renderCart(){
   var ul=$('#cartList');ul.innerHTML='';var n=0,t=0,lines=[];
   Object.keys(cart).forEach(function(id){var p=PRODUCTS[id],q=cart[id];n+=q;t+=p.p*q;lines.push(q+'x '+p.n);
